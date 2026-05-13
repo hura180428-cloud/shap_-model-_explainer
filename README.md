@@ -1,4 +1,5 @@
-# shap_-model-_explainer
+Model-_explainer
+1. Shap
 * Its mean
 - Explain contribution of features to target,
 - Interpret Why the model predict one individual as positive or nagative
